@@ -22,6 +22,7 @@ A list of awesome AI products and services.
 * [ChatGPT](https://chat.openai.com/chat)
 * [WSUP AI](https://wsupai.app/) - Free AI character chat in the browser, no sign up (SFW only)
 * [objekto.io](https://objekto.io/en) - AI designs a multi-part 3D-printable object from a few words, a photo or a sketch, then has it printed and delivered (France only)
+* [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Free evidence-based clinical & WHO Asia-Pacific nutrition calculators, 5 installable AI agent SKILL.md playbooks, and zero-auth Remote MCP across a 15-language directory
 
 ## Search
 
