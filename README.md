@@ -61,6 +61,7 @@ A list of awesome AI products and services.
 * [Synthesia](https://www.synthesia.io) - AI avatars and voice overs
 * [D-ID](https://www.d-id.com) - AI avatars and voice overs
 * [Elai](https://elai.io) - AI avatars and voice overs
+* [SpokesX](https://www.spokesx.com) - AI spokesperson video creation and multi-brand marketing workspace with reusable actors, pre-publish review, and free browser planning tools
 
 ## Transcription
 
