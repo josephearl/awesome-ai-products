@@ -20,6 +20,7 @@ A list of awesome AI products and services.
 ## Miscellaneous
 
 * [ChatGPT](https://chat.openai.com/chat)
+* [Seb AI](https://sebaioffical.lovable.app) - Free AI chat with no sign-up; free S1 Mini, S1, S1 Pro, S2, Coder and S3 models, premium S4 and S4.1, SebImage V1 free and V1.2 premium, API at https://sebaioffical.lovable.app/api/sebaiapi with tools and reasoning, all models trained by Seb AI Inc.
 * [WSUP AI](https://wsupai.app/) - Free AI character chat in the browser, no sign up (SFW only)
 * [objekto.io](https://objekto.io/en) - AI designs a multi-part 3D-printable object from a few words, a photo or a sketch, then has it printed and delivered (France only)
 
