@@ -60,6 +60,7 @@ A list of awesome AI products and services.
 * [Synthesys](https://synthesys.io) - AI avatars and voice overs
 * [Synthesia](https://www.synthesia.io) - AI avatars and voice overs
 * [D-ID](https://www.d-id.com) - AI avatars and voice overs
+* [LobbyClip](https://www.lobbyclip.com/) - Generates hotel-lobby duo videos from two photos of friends, couples or pets; free layout previews and paid MP4 output.
 * [Elai](https://elai.io) - AI avatars and voice overs
 
 ## Transcription
