@@ -1,4 +1,4 @@
-# Awesome AI Products [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+# Awesome AI Products [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
 A list of awesome AI products and services.
 
@@ -33,7 +33,6 @@ A list of awesome AI products and services.
 * [Copymatic](https://copymatic.ai) - AI copywriter
 * [Outwrite](https://www.outwrite.com/) - AI writing assistant
 * [Rytr](https://rytr.me) - AI writing assistant
-* [Tome](https://beta.tome.app) - AI powered storytelling
 * [Quillbot](https://quillbot.com) - AI powered paraphrasing tool
 
 ## Art
@@ -61,6 +60,7 @@ A list of awesome AI products and services.
 * [Synthesia](https://www.synthesia.io) - AI avatars and voice overs
 * [D-ID](https://www.d-id.com) - AI avatars and voice overs
 * [Elai](https://elai.io) - AI avatars and voice overs
+* [happywan.best](https://happywan.best/) - Browser studio for 2–45s 1080p AI videos with native sound and up to 70 multimodal references
 
 ## Transcription
 
@@ -91,5 +91,4 @@ A list of awesome AI products and services.
 
 * [DoNotPay](https://donotpay.com) - The world's first AI lawyer
 * [LexMachina](https://lexmachina.com) - AI powered legal analytics
-* [CARA A.I.](https://casetext.com/cara-ai/) - AI powered legal search
 * [Kira](https://kirasystems.com) - AI powered document analysis
